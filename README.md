@@ -2,7 +2,7 @@
 
 Author: **Tokengrinder**
 
-This source-only Lean development proves the statement of [Erdős Problem 252](https://www.erdosproblems.com/252) for every natural exponent:
+**Solved.** This is a complete Lean proof of [Erdős problem 252](https://www.erdosproblems.com/252), for every exponent:
 
 ```lean
 theorem Erdos252.erdos_252 (k : ℕ) :
