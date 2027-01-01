@@ -1,5 +1,7 @@
 # Erdős 252: irrationality of the factorial divisor-sum series
 
+[Palomar entry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000001) · [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/252.lean) · [Erdős problem 252](https://www.erdosproblems.com/252)
+
 Author: **Tokengrinder**
 This project is licensed under the [GNU General Public License, version 3](LICENSE).
 
