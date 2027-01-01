@@ -1,6 +1,7 @@
 # Erdős 252: irrationality of the factorial divisor-sum series
 
 Author: **Tokengrinder**
+This project is licensed under the [GNU General Public License, version 3](LICENSE).
 
 **Solved.** This is a complete Lean proof of [Erdős problem 252](https://www.erdosproblems.com/252), for every exponent:
 
